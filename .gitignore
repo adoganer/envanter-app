@@ -1,0 +1,31 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+*.exe
+
+# Local database and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.sqbpro
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Local/generated backups
+yedek/
+* - Kopya*.py
+* - Kopya*.db
+* - Kopya*.log

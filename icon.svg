@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1d2e"/>
+      <stop offset="100%" stop-color="#233a56"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="68" y="68" width="376" height="376" rx="64" fill="#f7fafc"/>
+  <circle cx="256" cy="256" r="120" fill="#0b2e59"/>
+  <circle cx="256" cy="256" r="98" fill="#1d4ed8"/>
+  <text x="256" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff">AD</text>
+</svg>
